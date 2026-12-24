@@ -1,4 +1,4 @@
-package com.nsg.javainital;
+package com.aa.javainital;
 
 public class IdentifierDemo2 {
 
