@@ -1,6 +1,6 @@
 package com.psk.variable;
 
-public class Student1client {
+public class Student1Client {
  
 	public static void main(String[] arg) {
 		
